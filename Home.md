@@ -48,5 +48,11 @@ Browse in your files, look for a LOG file and read it.
 ## About
 Shows general information about this cool plugin 
 
+# How to build a packet manually and send it
+> 1. Click on Sender
+
+![image](https://github.com/ElectronicCats/flipper-rs485modbus/assets/156373864/f8b69595-5b33-4980-8e41-46d36355e9ae) 
+
+
 
 
