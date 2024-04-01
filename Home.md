@@ -1,5 +1,6 @@
 Welcome to the flipper-rs485modbus wiki!
-This plugin includes features to work with Modbus RTU networks, now you can interact with industrial networks using the pocket-size device Flipper Zero, basic tasks like sniffing and injection are available, making easier to perform activities like analisys, errors detection and configuration of new servers to the network.
+
+This plugin includes features to work with Modbus RTU networks, now you can interact with industrial networks using the pocket-size device Flipper Zero, basic tasks like sniffing and injection are available, making easier to perform activities like analysis, errors detection and configuration of new servers to the network.
 
 # Requirements
 * Electronic Cats Flipper Addon "Modbus"
