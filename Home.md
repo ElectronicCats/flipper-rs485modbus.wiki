@@ -7,6 +7,37 @@ This plugin includes features to work with Modbus RTU networks. Now you can inte
 * Unleashed Firmware Installed on Flipper (Tested on unlshd-071e)
 ![image](https://github.com/ElectronicCats/flipper-rs485modbus/assets/156373864/040a7682-1d94-4c2a-9b79-d2c5304684cd)
 
+## Installation steps
+
+1. Go to the [release section of this GitHub repository](https://github.com/ElectronicCats/flipper-rs485modbus/releases) and download the latest _**.fap**_ file.
+
+2. Connect your Flipper to either [qFlipper](https://flipperzero.one/update), [Flipper Lab](https://lab.flipper.net/), or the Flipper mobile app (if Experimental Options are enabled).
+
+3. Using the File Manager system navigate to the Apps Folder.
+
+4. Upload the _**.fap**_ file to the path you prefer. It is recommended to create a new folder or use an existing folder as the “Misc” folder.
+
+Done! The app should now appear in your Flipper's installation path. 
+
+## Installation workflow examples
+
+Below, you can find videos on the workflow to install any of the apps developed by Electronic Cats, including the one from this repository. Each video shows the workflow for all the possible alternatives to install the app, use the more convenient for you!
+
+> [!Note]
+> _**AS INDICATED IN THE ABOVE INSTRUCTIONS, IT IS NOT MANDATORY TO STORE THE APPS IN AN SPECIFIC FOLDER, YOU CAN STORE THE APPS IN WHICHEVER FOLDER YOU WANT OR CREATE AND NAME A NEW ONE AS LONG AS IT IS IN THE APPS FOLDER**_.
+
+### qFlipper
+
+https://github.com/user-attachments/assets/185eba41-525e-4ea2-afdd-2fd2bb3eaba0
+
+### Flipper Lab
+
+https://github.com/user-attachments/assets/26f61528-3001-45fc-9340-fb2e4b957522
+
+### Flipper Mobile App
+
+https://github.com/user-attachments/assets/337db51a-9b85-411b-ab81-0c884d54d586
+
 
 # Menus description
 ## Main Menu
